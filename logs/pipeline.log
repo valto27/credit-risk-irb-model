@@ -1,0 +1,9 @@
+2026-05-09 16:35:09,167 - INFO - Data loaded and preprocessed.
+2026-05-09 16:35:09,328 - INFO - Selected 15 features.
+2026-05-09 16:35:09,349 - INFO - Data split complete.
+2026-05-09 16:35:09,422 - INFO - Scorecard built.
+2026-05-09 16:35:09,439 - INFO - Model trained.
+2026-05-09 16:35:09,475 - INFO - Predictions computed.
+2026-05-09 16:35:09,480 - INFO - Stress test complete.
+2026-05-09 16:35:09,494 - INFO - PSI monitoring complete.
+2026-05-09 16:35:09,494 - INFO - Pipeline finished successfully.
